@@ -3,3 +3,4 @@ __pycache__/
 *.db
 *.mp3
 *.wav
+models/
